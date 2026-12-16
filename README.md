@@ -28,6 +28,18 @@ Then ask, for example, "Write an AI declaration for my article" or
 "Lag en KI-erklæring for artikkelen min". Claude asks the same questions as
 the web page and writes the log and the declaration.
 
+## What this plugin runs and sends
+
+- **The skill** contains only instructions and text templates. It runs no
+  code, installs nothing, starts no servers and sends no data anywhere of its
+  own. It works on the answers you give Claude in the conversation.
+- **The web page** (`index.html`) runs only in your browser. It makes no
+  network requests and stores your choices in your browser's local storage
+  (key `ai-compass-generic-v1`) so they are still there next time. Use
+  *Reset* on the page to clear them.
+- **`scripts/extract-texts.js`** is a maintainer tool that regenerates the
+  skill's texts from `index.html`. The plugin never runs it.
+
 ## For maintainers
 
 `index.html` is the source of truth. After changing its texts or norms, run
