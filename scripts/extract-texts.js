@@ -9,7 +9,7 @@ const ctx={}; new Function('ctx',code+';ctx.NORMS=NORMS;ctx.T=T;ctx.USES=USES;ct
 const {T,NORMS,USES,WORK}=ctx;
 function pre(L){const s=L.sentenceUse('XNAME',80,80,false); const i=s.indexOf('xname'); const t=s.slice(i+5); const sep=t.match(/^[ ,]+/)[0]; return s.slice(0,i)+'{use label, lower case}'+sep;}
 const names={en:'English',nb:'Norsk (bokmål)',sv:'Svenska'};
-let o='# AI Use Compass – texts and templates\n\nGenerated from the AI Use Compass web page (`index.html` at the plugin root) by `scripts/extract-texts.js`. Do not edit by hand. Use these texts verbatim; fill the `{...}` slots.\n';
+let o='# AI Use Compass – texts and templates\n\nGenerated from the AI Use Compass web page (https://eldenax.github.io/ai-use-compass/, branch `gh-pages`). Do not edit by hand. Use these texts verbatim; fill the `{...}` slots.\n';
 for(const l of Object.keys(T)){
  const L=T[l]; o+=`\n## ${names[l]||l} (\`${l}\`)\n\n### Kinds of work\n\n| id | label | phrase used in sentences |\n|---|---|---|\n`;
  WORK.forEach(w=>o+=`| ${w} | ${L.work[w]} | ${L.workPhrase[w]} |\n`);
