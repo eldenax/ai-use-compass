@@ -1,7 +1,7 @@
 {
   "name": "ai-use-compass",
   "displayName": "AI Use Compass",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Guides you through how you used generative AI in an article, thesis or project, checks each use against suggested norms for sustainable AI use, and writes an AI use log and a journal AI declaration in English, Norwegian or Swedish.",
   "author": {
     "name": "Åke Elden",

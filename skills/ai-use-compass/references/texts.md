@@ -1,6 +1,6 @@
 # AI Use Compass – texts and templates
 
-Generated from the AI Use Compass web page (`index.html` at the plugin root) by `scripts/extract-texts.js`. Do not edit by hand. Use these texts verbatim; fill the `{...}` slots.
+Generated from the AI Use Compass web page (https://eldenax.github.io/ai-use-compass/, branch `gh-pages`). Do not edit by hand. Use these texts verbatim; fill the `{...}` slots.
 
 ## English (`en`)
 

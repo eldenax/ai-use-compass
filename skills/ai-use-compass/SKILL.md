@@ -6,8 +6,7 @@ description: Guide the user through how they used generative AI in an article, t
 # AI Use Compass
 
 This skill runs the AI Use Compass as a conversation. It uses the same
-questions, scales, norms and wording as the web page, which ships with this
-plugin as `index.html` at the plugin root and is published at
+questions, scales, norms and wording as the web page published at
 https://eldenax.github.io/ai-use-compass/.
 
 All texts, norms and templates are in `references/texts.md`. Read it before
@@ -134,6 +133,5 @@ guidelines and that every sentence is true before they submit.
 
 ## If the user prefers the web page
 
-Point them to https://eldenax.github.io/ai-use-compass/ or, when they have
-the plugin installed locally, to `index.html` in the plugin folder, which
-opens in any browser and works offline.
+Point them to https://eldenax.github.io/ai-use-compass/. It runs in any
+browser and sends nothing anywhere.
